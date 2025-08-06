@@ -1,0 +1,2 @@
+# Dependências do projeto
+cx_Oracle>=8.3.0
